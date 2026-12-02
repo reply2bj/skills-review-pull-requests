@@ -18,7 +18,7 @@ All great projects start with collaboration, and pull requests are the foundatio
 - **How long**: less than 30 minutes
 
 In this exercise, you will:
-
+ssss
 1. Open a pull request
 2. Assign yourself
 3. Leave a review
